@@ -5,8 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0F172A" />
+    <link rel="icon" href="img/favicon.png" type="image/png">
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <title>Desarrollo Web Profesional en Argentina | WebRun</title>
 
     <!-- META -->
@@ -59,16 +61,16 @@
 
         <!-- HERO / SLIDER -->
         <section class="hero">
-    <div class="container hero-content">
-        <h1 class="brand-slider">
-            <span class="web">webrun</span><span id="dynamic-word" class="run">.dev</span>
-        </h1>
+            <div class="container hero-content">
+                <h1 class="brand-slider">
+                    <span class="web">web<em>Run</em></span><span id="dynamic-word" class="run">.dev</span>
+                </h1>
 
-        <p>Desarrollo, optimización y crecimiento digital para tu negocio.</p>
+                <p>Desarrollo, optimización y crecimiento digital para tu negocio.</p>
 
-        <a href="#" class="btn-primary">Iniciar Proyecto</a>
-    </div>
-</section>
+                <a href="#" class="btn-primary">Iniciar Proyecto</a>
+            </div>
+        </section>
 
         <!-- SERVICIOS -->
         <section class="services">
@@ -77,18 +79,31 @@
 
                 <div class="services-grid">
                     <div class="card">
-                        <h3>Desarrollo</h3>
-                        <p>Construcción de sitios modernos y escalables.</p>
+                        <i class="fa-solid fa-laptop-code fa-3x"></i>
+                        <h3>Desarrollo Web</h3>
+                        <p>Construimos sitios web modernos, escalables y adaptativos que funcionan perfectamente en
+                            todos los dispositivos.</p>
                     </div>
 
                     <div class="card">
+                        <i class="fa-solid fa-rocket fa-3x"></i>
                         <h3>Optimización</h3>
-                        <p>Mejora de velocidad y rendimiento.</p>
+                        <p>Mejoramos la velocidad, rendimiento y SEO de tu sitio para que tus clientes tengan una
+                            experiencia rápida y eficiente.</p>
                     </div>
 
                     <div class="card">
+                        <i class="fa-solid fa-shield-halved fa-3x"></i>
                         <h3>Seguridad</h3>
-                        <p>Protección y mantenimiento continuo.</p>
+                        <p>Protegemos tu web contra vulnerabilidades, realizamos backups automáticos y mantenemos tu
+                            sitio seguro 24/7.</p>
+                    </div>
+
+                    <div class="card">
+                        <i class="fa-solid fa-chart-line fa-3x"></i>
+                        <h3>Marketing Digital</h3>
+                        <p>Impulsamos tu negocio online con estrategias de marketing, análisis de datos y campañas que
+                            generan resultados reales.</p>
                     </div>
                 </div>
             </div>
@@ -99,7 +114,7 @@
     <!-- FOOTER -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2026 WebRun. Todos los derechos reservados.</p>
+            <p>&copy; <span id="year"></span> web<em>Run</em>. Todos los derechos reservados.</p>
         </div>
     </footer>
 
@@ -114,7 +129,7 @@
   "areaServed": "Argentina"
 }
 </script>
-<script src="js/main.js"></script>
+    <script src="js/main.js"></script>
 </body>
 
 </html>

@@ -43,3 +43,15 @@ function changeWord() {
 }
 
 setInterval(changeWord, 2500);
+
+const today = new Date();
+document.getElementById("year").textContent = today.getFullYear();
+
+const hero = document.querySelector('.hero');
+
+document.addEventListener('mousemove', (e) => {
+    const x = (e.clientX / window.innerWidth - 0.5) * 20;
+    const y = (e.clientY / window.innerHeight - 0.5) * 20;
+
+    hero.style.backgroundPosition = `calc(50% + ${x}px) calc(50% + ${y}px)`;
+});
